@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Three Color Themes</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      padding: 50px 30px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #222222;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .themes-container {
+      width: 100%;
+      max-width: 1500px;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8%;
+      align-items: center;
+    }
+
+    .theme-card {
+      min-height: 350px;
+      padding: 24px 22px;
+      border: 6px solid;
+      border-radius: 20px;
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.28);
+    }
+
+    .theme-card h1 {
+      margin: 20px 0 26px;
+      font-size: 32px;
+    }
+
+    .theme-card p {
+      margin: 0;
+      font-size: 20px;
+      line-height: 1.25;
+    }
+
+    /* Light Theme */
+    .light-theme {
+      background: #d1dbe9;
+      color: #111111;
+      border-color: #42c7c6;
+    }
+
+    .light-theme h1 {
+      color: #438ee8;
+    }
+
+    /* Dark Theme */
+    .dark-theme {
+      background: #061a32;
+      color: #f4f4f4;
+      border-color: #36b7d4;
+      border-top-color: #d32d82;
+    }
+
+    .dark-theme h1 {
+      color: #ff0750;
+    }
+
+    /* Nature Theme */
+    .nature-theme {
+      background: #c3d9c2;
+      color: #173d1c;
+      border-color: #8cbd80;
+    }
+
+    .nature-theme h1 {
+      color: #397c2d;
+    }
+
+    @media (max-width: 900px) {
+      .themes-container {
+        grid-template-columns: 1fr;
+        gap: 28px;
+        max-width: 520px;
+      }
+
+      .theme-card {
+        min-height: auto;
+      }
+
+      .theme-card h1 {
+        font-size: 28px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="themes-container">
+
+    <section class="theme-card light-theme">
+      <h1>Light Theme</h1>
+      <p>
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+        Necessitatibus repellendus labore numquam obcaecati!
+        Cum ratione quaerat aliquid praesentium nihil. Minus soluta
+        doloribus totam explicabo nemo suscipit consectetur iusto
+        perspiciatis veniam!
+      </p>
+    </section>
+
+    <section class="theme-card dark-theme">
+      <h1>Dark Theme</h1>
+      <p>
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+        At animi iure earum tempora omnis in repellendus placeat.
+        Dolores amet neque accusamus voluptatem molestias eos
+        pariatur deleniti? Hic incidunt enim fuga!
+      </p>
+    </section>
+
+    <section class="theme-card nature-theme">
+      <h1>Nature Theme</h1>
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+        Eum, facere tenetur consequatur fugiat modi odio tempore
+        quidem nisi possimus consectetur unde exercitationem
+        aperiam doloribus voluptas repellendus sunt provident
+        numquam quam.
+      </p>
+    </section>
+
+  </main>
+</body>
+</html>
